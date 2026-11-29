@@ -16,9 +16,9 @@ cr = db.cursor()
 
 #Create The Tables and Fields
 cr.execute(
-    "create table if not exists users (user_id intger, name text)")
+    "create table if not exists users (user_id INTEGER, name text)")
 cr.execute(
-    " create table if not exists skills (name text, proress intger, user_id intger)")
+    " create table if not exists skills (name TEXT, progress INTEGER, user_id INTEGER)")
 
 #Inserting Data
 # cr.execute("insert into users(user_id, name) values(1, 'Tebo')")
